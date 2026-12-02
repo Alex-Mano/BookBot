@@ -6,9 +6,8 @@ def get_letter_count(book_text:str) -> dict[str, int]:
     letter_count : dict[str, int] = {}
     for word in book_text:
         for letter in word:
-            counter = 1
             if letter not in letter_count:
-                letter_count[letter] = counter
+                letter_count[letter] = 1
             else: 
                 letter_count[letter] += 1
     

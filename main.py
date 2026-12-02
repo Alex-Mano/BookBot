@@ -12,8 +12,6 @@ def main():
     word_count = get_word_count(get_book_text(frankenstein_path))
     book_text = get_book_text(frankenstein_path)
     print(f"Found {word_count} total words")
- 
-
     letter_count = get_letter_count(book_text)
     print(letter_count)
 
