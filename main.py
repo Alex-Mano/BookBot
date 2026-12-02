@@ -1,6 +1,6 @@
 from stats import get_word_count, get_letter_count
 
-frankenstein_path = "/Users/alexandrumanolache/Documents/BootDev/BookBot/books/frankenstein.txt"
+frankenstein_path = "books/frankenstein.txt"
 
 def get_book_text(path_to_file):
     with open(path_to_file) as f:
